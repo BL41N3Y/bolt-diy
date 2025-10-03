@@ -30,8 +30,8 @@ export async function onRequest(context) {
   const [username, password] = decoded.split(':');
   
   // Your credentials here
-  const VALID_USERNAME = 'your_username';
-  const VALID_PASSWORD = 'your_password';
+  const VALID_USERNAME = 'bolt_username';
+  const VALID_PASSWORD = 'bolt_password';
   
   // Check if the credentials match
   if (username !== VALID_USERNAME || password !== VALID_PASSWORD) {
